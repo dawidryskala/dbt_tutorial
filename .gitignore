@@ -8,3 +8,11 @@ wheels/
 
 # Virtual environments
 .venv
+.user.yml
+
+word_documentations/
+*.tmp
+~$*
+
+# VS Code
+*.code-workspace
